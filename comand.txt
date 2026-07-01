@@ -6,3 +6,4 @@ git remote add origin https://github.com/nirjhonhasan/my-first-github.git
 git push -u origin main
 
 
+Hello, this is updated notice
